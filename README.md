@@ -2,6 +2,11 @@
 
 A simple ESP32 Bluetooth keyboard project using the ESP32 BLE Keyboard library.
 
+This Code works for the Following devices as of the 12 of May 2026
+ChromeBook
+
+I will add support for windows pc Very Very soon
+
 This project turns an ESP32 into a Bluetooth keyboard that can automatically:
 
 * Open Chrome tabs
